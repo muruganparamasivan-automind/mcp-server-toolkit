@@ -1,0 +1,47 @@
+{
+  "name": "mcp-server-toolkit",
+  "version": "1.0.0",
+  "description": "Production-grade MCP server collection for Claude — filesystem, database, web, GitHub, calendar, email, Slack, memory, shell, and weather",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "shared/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "eslint packages/**/src/**/*.ts",
+    "clean": "rm -rf packages/*/dist",
+    "start:filesystem": "node packages/filesystem/dist/index.js",
+    "start:database": "node packages/database/dist/index.js",
+    "start:web": "node packages/web/dist/index.js",
+    "start:github": "node packages/github/dist/index.js",
+    "start:calendar": "node packages/calendar/dist/index.js",
+    "start:email": "node packages/email/dist/index.js",
+    "start:slack": "node packages/slack/dist/index.js",
+    "start:memory": "node packages/memory/dist/index.js",
+    "start:shell": "node packages/shell/dist/index.js",
+    "start:weather": "node packages/weather/dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "eslint": "^9.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Murugan Paramasivan <muruganparamasivan-automind>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muruganparamasivan-automind/mcp-server-toolkit"
+  },
+  "keywords": [
+    "mcp", "model-context-protocol", "claude", "anthropic",
+    "filesystem", "database", "github", "ai-tools", "agentic-ai"
+  ]
+}

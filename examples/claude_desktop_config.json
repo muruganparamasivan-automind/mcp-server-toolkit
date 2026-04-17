@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/filesystem/dist/index.js"],
+      "env": {
+        "FILESYSTEM_ROOT": "/Users/yourname/Documents"
+      }
+    },
+    "database": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/database/dist/index.js"],
+      "env": {
+        "DB_TYPE": "sqlite",
+        "DB_PATH": "/Users/yourname/.mcp/data.db"
+      }
+    },
+    "web": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/web/dist/index.js"],
+      "env": {
+        "WEB_TIMEOUT_MS": "15000"
+      }
+    },
+    "github": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/github/dist/index.js"],
+      "env": {
+        "GITHUB_TOKEN": "ghp_your_token_here"
+      }
+    },
+    "memory": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/memory/dist/index.js"],
+      "env": {
+        "MEMORY_DIR": "/Users/yourname/.mcp/memory"
+      }
+    },
+    "shell": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/shell/dist/index.js"],
+      "env": {
+        "SHELL_TIMEOUT_MS": "30000"
+      }
+    },
+    "weather": {
+      "command": "node",
+      "args": ["/path/to/mcp-server-toolkit/packages/weather/dist/index.js"],
+      "env": {
+        "OPENWEATHERMAP_API_KEY": "optional_key_for_richer_data"
+      }
+    }
+  }
+}
